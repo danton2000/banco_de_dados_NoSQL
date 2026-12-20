@@ -1,1 +1,11 @@
 dados.json
+chaves.json
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+*.zip
+*.pptx
+*.docx
+.vscode/
